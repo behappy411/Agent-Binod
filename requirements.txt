@@ -1,0 +1,9 @@
+langchain
+langchain-google-genai
+langgraph
+google-search-results
+python-dotenv
+wikipedia
+numexpr
+langchain-experimental
+pytest
